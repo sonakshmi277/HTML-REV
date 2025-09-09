@@ -1,0 +1,17 @@
+Key Features of Node.js:
+
+Asynchronous and Event-Driven – All APIs of Node.js are asynchronous, meaning they are non-blocking. 
+It uses an event-driven architecture to handle multiple requests efficiently.
+
+Single-Threaded but Highly Scalable – Node.js uses a single-threaded event loop to handle multiple concurrent connections without creating multiple threads, 
+making it very scalable.
+
+Fast Execution – Built on Chrome’s V8 engine, Node.js executes JavaScript code very quickly.
+
+Cross-Platform – Node.js can run on multiple platforms like Windows, Linux, and macOS.
+
+No Buffering – Node.js applications output data in chunks, rather than buffering the entire response, which improves performance.
+
+NPM (Node Package Manager) – Provides access to thousands of open-source libraries and modules, making development faster and easier.
+
+Community Support – Node.js has a large, active community that contributes to libraries, frameworks, and tools.
