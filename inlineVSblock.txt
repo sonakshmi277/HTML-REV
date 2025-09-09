@@ -1,1 +1,7 @@
-What are HTML tags?
+In HTML, elements are classified as block-level or inline-level based on how they are displayed on a webpage. 
+Block-level elements occupy the full width available and always start on a new line. Examples include <div>, <p>,
+ <h1>–<h6>, <section>, and <form>. They can contain other block-level or inline elements and are typically used to 
+ structure the main sections of a page. On the other hand, inline-level elements take only as much width as their 
+ content requires and do not start on a new line. Examples include <span>, <a>, <strong>, <em>, and <img>. 
+ Inline elements are usually used to style or manipulate small parts of content within a block-level element. 
+ Understanding the difference is important for proper layout and design of webpages.
